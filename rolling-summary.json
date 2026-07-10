@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "date": "2026-07-10",
+    "total_ai_credits": 27.113,
+    "total_tokens": 0,
+    "total_runs": 1,
+    "total_action_minutes": 5,
+    "active_workflows": 1
+  }
+]

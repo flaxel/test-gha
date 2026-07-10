@@ -2,10 +2,25 @@
   "date": "2026-07-10",
   "period_days": 30,
   "overall": {
-    "total_runs": 0,
-    "total_ai_credits": 0,
+    "total_runs": 1,
+    "total_ai_credits": 27.113,
     "total_tokens": 0,
-    "total_action_minutes": 0
+    "total_action_minutes": 5
   },
-  "workflows": []
+  "workflows": [
+    {
+      "workflow_name": "Daily Agentic Workflow AIC Usage Audit",
+      "run_count": 1,
+      "total_ai_credits": 27.113,
+      "avg_ai_credits": 27.113,
+      "total_tokens": 0,
+      "avg_tokens": 0,
+      "total_turns": 0,
+      "avg_turns": 0.0,
+      "total_action_minutes": 5,
+      "error_count": 0,
+      "warning_count": 0,
+      "latest_run_url": "https://github.com/flaxel/test-gha/actions/runs/29083510998"
+    }
+  ]
 }
