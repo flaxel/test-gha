@@ -39,7 +39,7 @@ tools:
   cache-memory: true
   web-fetch:
 
-timeout-minutes: 10
+timeout-minutes: 20
 
 ---
 
